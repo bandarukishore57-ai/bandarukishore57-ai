@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>B.Kishore | Futuristic Portfolio</title>
+
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+ background:#050816;color:white;font-family:Arial,sans-serif;
+ overflow-x:hidden;
+}
+body:before{
+ content:"";position:fixed;inset:0;z-index:-2;
+ background:radial-gradient(circle at 15% 20%,#142d61,transparent 40%),
+ radial-gradient(circle at 85% 80%,#42165d,transparent 40%);
+}
+nav{
+ position:sticky;top:0;z-index:100;
+ display:flex;justify-content:space-between;align-items:center;
+ padding:20px 8%;background:#050816dd;backdrop-filter:blur(15px);
+ border-bottom:1px solid #174b69;
+}
+.logo{font-size…
